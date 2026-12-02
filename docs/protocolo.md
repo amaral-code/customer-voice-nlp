@@ -34,4 +34,12 @@ mede memória. Por isso há dois testes, e **o que vale é o segundo**:
 
 ## Desvios
 
-Nenhum até este commit.
+Escritos depois de comparar os modelos e **antes** de calcular qualquer resultado de tema ou de alerta:
+
+- **Qual previsão alimenta o alerta.** O protocolo não dizia. O modelo próprio venceu nos dois tipos de texto, e a
+  previsão dele sobre as mesmas frases do treino é memória. O teste principal usa as previsões de **frase nunca
+  vista**. A versão treinada com tudo (o que iria para produção) sai ao lado, e é ela que monta a lista do CRM.
+- **Controle a mais:** o mesmo teste só entre clientes que escreveram algo nos 90 dias, porque escrever muito já é
+  sinal. Sem isso, o alerta poderia medir a existência do chamado, e não o tom.
+- **O gerador sorteia o tom irritado a partir da situação do cliente**, com 10% trocado. A ligação entre tom e
+  cancelamento foi posta nos dados; achá-la não é descoberta sobre clientes reais.
