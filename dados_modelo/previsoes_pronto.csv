@@ -1,0 +1,294 @@
+texto,positivo,neutro,negativo,sentimento
+A API retorna erro de autenticação. Estamos parados e precisamos de solução hoje.,0.2922,0.1231,0.5846,negativo
+A API retorna erro de autenticação. Já é a terceira vez que isso acontece.,0.2181,0.1385,0.6434,negativo
+A API retorna erro de autenticação. Ninguém retornou o contato anterior.,0.2714,0.197,0.5316,negativo
+"A API retorna erro de autenticação. Não é urgente, mas gostaria de entender.",0.1915,0.1949,0.6136,negativo
+A API retorna erro de autenticação. Obrigado desde já.,0.2199,0.1358,0.6443,negativo
+A API retorna erro de autenticação. Podem me orientar?,0.2356,0.1955,0.569,negativo
+"A API retorna erro de autenticação. Quando for possível, verifiquem.",0.3682,0.1619,0.4699,negativo
+A API retorna erro de autenticação. Se continuar assim vamos rever o contrato.,0.348,0.1588,0.4932,negativo
+A equipe adotou muito rápido porém a ferramenta é confusa para o time.,0.2711,0.154,0.5749,negativo
+A equipe adotou muito rápido porém o sistema vive lento.,0.6334,0.2193,0.1473,positivo
+A equipe adotou muito rápido porém o suporte demora demais para responder.,0.6773,0.1761,0.1467,positivo
+A equipe adotou muito rápido.,0.8581,0.0904,0.0515,positivo
+A equipe não entendeu o novo fluxo. Estamos parados e precisamos de solução hoje.,0.0854,0.3564,0.5582,negativo
+A equipe não entendeu o novo fluxo. Já é a terceira vez que isso acontece.,0.0946,0.4945,0.411,neutro
+A equipe não entendeu o novo fluxo. Ninguém retornou o contato anterior.,0.0699,0.5941,0.336,neutro
+"A equipe não entendeu o novo fluxo. Não é urgente, mas gostaria de entender.",0.1093,0.4533,0.4374,neutro
+A equipe não entendeu o novo fluxo. Obrigado desde já.,0.0629,0.349,0.5881,negativo
+A equipe não entendeu o novo fluxo. Podem me orientar?,0.0979,0.4894,0.4128,neutro
+"A equipe não entendeu o novo fluxo. Quando for possível, verifiquem.",0.1289,0.567,0.3041,neutro
+A equipe não entendeu o novo fluxo. Se continuar assim vamos rever o contrato.,0.1151,0.5125,0.3724,neutro
+A exportação gera um arquivo vazio. Estamos parados e precisamos de solução hoje.,0.3396,0.0933,0.5671,negativo
+A exportação gera um arquivo vazio. Já é a terceira vez que isso acontece.,0.293,0.1125,0.5946,negativo
+A exportação gera um arquivo vazio. Ninguém retornou o contato anterior.,0.2769,0.1375,0.5857,negativo
+"A exportação gera um arquivo vazio. Não é urgente, mas gostaria de entender.",0.193,0.1756,0.6313,negativo
+A exportação gera um arquivo vazio. Obrigado desde já.,0.2565,0.1011,0.6424,negativo
+A exportação gera um arquivo vazio. Podem me orientar?,0.1687,0.1304,0.701,negativo
+"A exportação gera um arquivo vazio. Quando for possível, verifiquem.",0.3103,0.1011,0.5886,negativo
+A exportação gera um arquivo vazio. Se continuar assim vamos rever o contrato.,0.5247,0.1142,0.3611,positivo
+A fatura veio com valor diferente. Estamos parados e precisamos de solução hoje.,0.6232,0.0706,0.3061,positivo
+A fatura veio com valor diferente. Já é a terceira vez que isso acontece.,0.5213,0.069,0.4097,positivo
+A fatura veio com valor diferente. Ninguém retornou o contato anterior.,0.5183,0.0917,0.3901,positivo
+"A fatura veio com valor diferente. Não é urgente, mas gostaria de entender.",0.3635,0.0931,0.5434,negativo
+A fatura veio com valor diferente. Obrigado desde já.,0.4396,0.0758,0.4846,negativo
+A fatura veio com valor diferente. Podem me orientar?,0.4104,0.1024,0.4872,negativo
+"A fatura veio com valor diferente. Quando for possível, verifiquem.",0.573,0.0733,0.3537,positivo
+A fatura veio com valor diferente. Se continuar assim vamos rever o contrato.,0.584,0.0757,0.3403,positivo
+A ferramenta é confusa para o time apesar de que a integração funcionou de primeira.,0.1178,0.1249,0.7573,negativo
+A ferramenta é confusa para o time.,0.093,0.092,0.815,negativo
+A integração funcionou de primeira porém a ferramenta é confusa para o time.,0.2621,0.1518,0.5861,negativo
+A integração funcionou de primeira porém o preço não compensa o que entrega.,0.3692,0.3282,0.3026,positivo
+A integração funcionou de primeira porém o sistema vive lento.,0.6701,0.2012,0.1287,positivo
+A integração funcionou de primeira.,0.7372,0.1547,0.1082,positivo
+A integração quebra toda semana apesar de que o funil ficou muito mais claro.,0.4309,0.3308,0.2383,positivo
+A integração quebra toda semana.,0.7503,0.1461,0.1036,positivo
+A sincronização com o ERP parou. Estamos parados e precisamos de solução hoje.,0.2636,0.1495,0.5868,negativo
+A sincronização com o ERP parou. Já é a terceira vez que isso acontece.,0.254,0.1582,0.5878,negativo
+A sincronização com o ERP parou. Ninguém retornou o contato anterior.,0.2606,0.251,0.4884,negativo
+"A sincronização com o ERP parou. Não é urgente, mas gostaria de entender.",0.1791,0.2524,0.5686,negativo
+A sincronização com o ERP parou. Obrigado desde já.,0.1903,0.1285,0.6812,negativo
+A sincronização com o ERP parou. Podem me orientar?,0.2117,0.2126,0.5758,negativo
+"A sincronização com o ERP parou. Quando for possível, verifiquem.",0.3499,0.1748,0.4753,negativo
+A sincronização com o ERP parou. Se continuar assim vamos rever o contrato.,0.3894,0.1802,0.4304,negativo
+Ainda estamos avaliando porém a integração quebra toda semana.,0.6124,0.2092,0.1784,positivo
+Ainda estamos avaliando porém o suporte demora demais para responder.,0.4289,0.2667,0.3043,positivo
+Ainda estamos avaliando.,0.491,0.2213,0.2877,positivo
+Aparece erro ao salvar a oportunidade. Estamos parados e precisamos de solução hoje.,0.4382,0.0677,0.4941,negativo
+Aparece erro ao salvar a oportunidade. Já é a terceira vez que isso acontece.,0.3607,0.0717,0.5675,negativo
+Aparece erro ao salvar a oportunidade. Ninguém retornou o contato anterior.,0.3532,0.1016,0.5452,negativo
+"Aparece erro ao salvar a oportunidade. Não é urgente, mas gostaria de entender.",0.2538,0.0985,0.6477,negativo
+Aparece erro ao salvar a oportunidade. Obrigado desde já.,0.2902,0.0717,0.6381,negativo
+Aparece erro ao salvar a oportunidade. Podem me orientar?,0.2559,0.0996,0.6445,negativo
+"Aparece erro ao salvar a oportunidade. Quando for possível, verifiquem.",0.4304,0.0747,0.4949,negativo
+Aparece erro ao salvar a oportunidade. Se continuar assim vamos rever o contrato.,0.4305,0.0774,0.4921,negativo
+As telas demoram para carregar. Estamos parados e precisamos de solução hoje.,0.5714,0.1704,0.2582,positivo
+As telas demoram para carregar. Já é a terceira vez que isso acontece.,0.4885,0.1864,0.3251,positivo
+As telas demoram para carregar. Ninguém retornou o contato anterior.,0.4258,0.2845,0.2896,positivo
+"As telas demoram para carregar. Não é urgente, mas gostaria de entender.",0.325,0.2671,0.408,negativo
+As telas demoram para carregar. Obrigado desde já.,0.4434,0.1665,0.39,positivo
+As telas demoram para carregar. Podem me orientar?,0.3341,0.265,0.4009,negativo
+"As telas demoram para carregar. Quando for possível, verifiquem.",0.6171,0.1734,0.2095,positivo
+As telas demoram para carregar. Se continuar assim vamos rever o contrato.,0.5573,0.1902,0.2525,positivo
+Atende o básico porém a ferramenta é confusa para o time.,0.1912,0.1473,0.6616,negativo
+Atende o básico porém o suporte resolve tudo com agilidade.,0.7187,0.1711,0.1103,positivo
+Atende o básico.,0.6811,0.2047,0.1142,positivo
+Até agora ainda estamos avaliando porém o suporte resolve tudo com agilidade.,0.5672,0.2134,0.2194,positivo
+Até agora ainda estamos avaliando.,0.4776,0.2304,0.292,positivo
+Até agora atende o básico porém a integração quebra toda semana.,0.5731,0.2487,0.1782,positivo
+Até agora atende o básico porém o funil ficou muito mais claro.,0.3286,0.3892,0.2821,neutro
+Até agora atende o básico porém o preço não compensa o que entrega.,0.2433,0.3917,0.365,neutro
+Até agora atende o básico.,0.5189,0.2571,0.224,positivo
+"Até agora funciona, mas falta personalização porém a equipe adotou muito rápido.",0.379,0.4098,0.2112,neutro
+"Até agora funciona, mas falta personalização porém o funil ficou muito mais claro.",0.1765,0.4899,0.3336,neutro
+"Até agora funciona, mas falta personalização porém o sistema vive lento.",0.2222,0.4485,0.3293,neutro
+"Até agora funciona, mas falta personalização porém o suporte demora demais para responder.",0.2391,0.4261,0.3347,neutro
+"Até agora funciona, mas falta personalização porém o suporte resolve tudo com agilidade.",0.3101,0.3875,0.3024,neutro
+"Até agora funciona, mas falta personalização.",0.1659,0.4591,0.375,neutro
+Até agora é parecido com o que já usávamos porém o funil ficou muito mais claro.,0.2609,0.3196,0.4195,negativo
+Até agora é parecido com o que já usávamos.,0.3973,0.1851,0.4176,negativo
+Frustrante: a ferramenta é confusa para o time apesar de que o suporte resolve tudo com agilidade.,0.0504,0.032,0.9175,negativo
+Frustrante: a ferramenta é confusa para o time.,0.0378,0.0253,0.937,negativo
+Frustrante: a integração quebra toda semana apesar de que o funil ficou muito mais claro.,0.1212,0.0648,0.814,negativo
+Frustrante: a integração quebra toda semana.,0.2338,0.0522,0.7139,negativo
+Frustrante: o preço não compensa o que entrega apesar de que a equipe adotou muito rápido.,0.0827,0.0549,0.8624,negativo
+Frustrante: o sistema vive lento apesar de que a integração funcionou de primeira.,0.0831,0.0504,0.8664,negativo
+Frustrante: o sistema vive lento.,0.1559,0.0725,0.7717,negativo
+Frustrante: o suporte demora demais para responder.,0.1143,0.0555,0.8301,negativo
+Fui cobrado por um usuário que já saiu. Estamos parados e precisamos de solução hoje.,0.3364,0.1683,0.4953,negativo
+Fui cobrado por um usuário que já saiu. Já é a terceira vez que isso acontece.,0.291,0.1757,0.5333,negativo
+Fui cobrado por um usuário que já saiu. Ninguém retornou o contato anterior.,0.2706,0.2643,0.4651,negativo
+"Fui cobrado por um usuário que já saiu. Não é urgente, mas gostaria de entender.",0.2156,0.2591,0.5253,negativo
+Fui cobrado por um usuário que já saiu. Obrigado desde já.,0.2941,0.1462,0.5597,negativo
+Fui cobrado por um usuário que já saiu. Podem me orientar?,0.2031,0.2199,0.577,negativo
+"Fui cobrado por um usuário que já saiu. Quando for possível, verifiquem.",0.4292,0.1729,0.3979,positivo
+Fui cobrado por um usuário que já saiu. Se continuar assim vamos rever o contrato.,0.4138,0.1946,0.3917,positivo
+"Funciona, mas falta personalização.",0.275,0.4319,0.2931,neutro
+Gostamos muito: a equipe adotou muito rápido porém a ferramenta é confusa para o time.,0.408,0.1131,0.4789,negativo
+Gostamos muito: a equipe adotou muito rápido porém a integração quebra toda semana.,0.888,0.0635,0.0485,positivo
+Gostamos muito: a equipe adotou muito rápido porém o preço não compensa o que entrega.,0.7636,0.1294,0.107,positivo
+Gostamos muito: a equipe adotou muito rápido porém o sistema vive lento.,0.8139,0.0987,0.0874,positivo
+Gostamos muito: a equipe adotou muito rápido porém o suporte demora demais para responder.,0.808,0.095,0.0969,positivo
+Gostamos muito: a equipe adotou muito rápido.,0.9127,0.0478,0.0395,positivo
+Gostamos muito: a integração funcionou de primeira porém a ferramenta é confusa para o time.,0.4615,0.1028,0.4357,positivo
+Gostamos muito: a integração funcionou de primeira porém o preço não compensa o que entrega.,0.6099,0.1669,0.2232,positivo
+Gostamos muito: a integração funcionou de primeira porém o sistema vive lento.,0.8301,0.0881,0.0818,positivo
+Gostamos muito: a integração funcionou de primeira porém o suporte demora demais para responder.,0.8229,0.0895,0.0877,positivo
+Gostamos muito: a integração funcionou de primeira.,0.8796,0.066,0.0544,positivo
+Gostamos muito: o funil ficou muito mais claro porém a integração quebra toda semana.,0.7016,0.1559,0.1425,positivo
+Gostamos muito: o funil ficou muito mais claro porém o suporte demora demais para responder.,0.574,0.1951,0.2309,positivo
+Gostamos muito: o funil ficou muito mais claro.,0.6386,0.1661,0.1953,positivo
+Gostamos muito: o suporte resolve tudo com agilidade porém o sistema vive lento.,0.7605,0.1209,0.1186,positivo
+Gostamos muito: o suporte resolve tudo com agilidade porém o suporte demora demais para responder.,0.754,0.1226,0.1235,positivo
+Gostamos muito: o suporte resolve tudo com agilidade.,0.8504,0.0748,0.0748,positivo
+Gostamos muito: os relatórios mudaram nossa rotina porém a ferramenta é confusa para o time.,0.1762,0.1066,0.7172,negativo
+Gostamos muito: os relatórios mudaram nossa rotina porém o suporte demora demais para responder.,0.4901,0.1572,0.3528,positivo
+Gostamos muito: os relatórios mudaram nossa rotina.,0.5248,0.1279,0.3473,positivo
+Infelizmente a ferramenta é confusa para o time apesar de que os relatórios mudaram nossa rotina.,0.1011,0.0753,0.8236,negativo
+Infelizmente a ferramenta é confusa para o time.,0.1339,0.0806,0.7855,negativo
+Infelizmente a integração quebra toda semana apesar de que o funil ficou muito mais claro.,0.5371,0.2235,0.2393,positivo
+Infelizmente a integração quebra toda semana apesar de que o suporte resolve tudo com agilidade.,0.7399,0.0993,0.1608,positivo
+Infelizmente a integração quebra toda semana.,0.7924,0.0813,0.1263,positivo
+Infelizmente o preço não compensa o que entrega apesar de que a equipe adotou muito rápido.,0.49,0.208,0.302,positivo
+Infelizmente o sistema vive lento apesar de que os relatórios mudaram nossa rotina.,0.3729,0.173,0.4541,negativo
+Infelizmente o sistema vive lento.,0.4816,0.1531,0.3653,positivo
+"No geral, ainda estamos avaliando porém a integração quebra toda semana.",0.6164,0.2229,0.1607,positivo
+"No geral, ainda estamos avaliando.",0.5534,0.2297,0.2169,positivo
+"No geral, atende o básico porém a equipe adotou muito rápido.",0.7134,0.1983,0.0883,positivo
+"No geral, atende o básico.",0.5549,0.2576,0.1875,positivo
+"No geral, funciona, mas falta personalização porém a equipe adotou muito rápido.",0.4254,0.4257,0.1488,neutro
+"No geral, funciona, mas falta personalização porém a ferramenta é confusa para o time.",0.1302,0.3397,0.5301,negativo
+"No geral, funciona, mas falta personalização porém o sistema vive lento.",0.2434,0.5048,0.2518,neutro
+"No geral, funciona, mas falta personalização.",0.1719,0.5377,0.2904,neutro
+"No geral, é parecido com o que já usávamos porém a equipe adotou muito rápido.",0.6252,0.1903,0.1845,positivo
+"No geral, é parecido com o que já usávamos porém a integração funcionou de primeira.",0.5957,0.2093,0.195,positivo
+"No geral, é parecido com o que já usávamos porém o preço não compensa o que entrega.",0.2696,0.2797,0.4507,negativo
+"No geral, é parecido com o que já usávamos porém o sistema vive lento.",0.4052,0.2647,0.3301,positivo
+"No geral, é parecido com o que já usávamos.",0.4331,0.2047,0.3622,positivo
+Não encontro onde criar o relatório. Estamos parados e precisamos de solução hoje.,0.184,0.4839,0.332,neutro
+Não encontro onde criar o relatório. Já é a terceira vez que isso acontece.,0.1408,0.597,0.2622,neutro
+Não encontro onde criar o relatório. Ninguém retornou o contato anterior.,0.0936,0.6932,0.2133,neutro
+"Não encontro onde criar o relatório. Não é urgente, mas gostaria de entender.",0.1417,0.5106,0.3477,neutro
+Não encontro onde criar o relatório. Obrigado desde já.,0.153,0.4708,0.3762,neutro
+Não encontro onde criar o relatório. Podem me orientar?,0.1232,0.5987,0.278,neutro
+"Não encontro onde criar o relatório. Quando for possível, verifiquem.",0.1849,0.6267,0.1885,neutro
+Não encontro onde criar o relatório. Se continuar assim vamos rever o contrato.,0.1796,0.6015,0.2189,neutro
+"Não recomendo, a ferramenta é confusa para o time.",0.0688,0.268,0.6631,negativo
+"Não recomendo, a integração quebra toda semana apesar de que a integração funcionou de primeira.",0.1869,0.4273,0.3858,neutro
+"Não recomendo, a integração quebra toda semana apesar de que o suporte resolve tudo com agilidade.",0.2171,0.3838,0.399,negativo
+"Não recomendo, a integração quebra toda semana.",0.2322,0.4779,0.2899,neutro
+"Não recomendo, o preço não compensa o que entrega.",0.079,0.4252,0.4958,negativo
+"Não recomendo, o sistema vive lento apesar de que o suporte resolve tudo com agilidade.",0.1343,0.3647,0.501,negativo
+"Não recomendo, o sistema vive lento.",0.1274,0.4597,0.4129,neutro
+"Não recomendo, o suporte demora demais para responder apesar de que a integração funcionou de primeira.",0.1781,0.4138,0.4081,neutro
+O funil ficou muito mais claro porém a integração quebra toda semana.,0.4257,0.3337,0.2406,positivo
+O funil ficou muito mais claro porém o sistema vive lento.,0.243,0.4326,0.3244,neutro
+O funil ficou muito mais claro porém o suporte demora demais para responder.,0.2804,0.3706,0.349,neutro
+O funil ficou muito mais claro.,0.2362,0.4388,0.325,neutro
+O login falha para alguns usuários. Estamos parados e precisamos de solução hoje.,0.2386,0.1486,0.6127,negativo
+O login falha para alguns usuários. Já é a terceira vez que isso acontece.,0.1889,0.151,0.6601,negativo
+O login falha para alguns usuários. Ninguém retornou o contato anterior.,0.1881,0.2111,0.6007,negativo
+"O login falha para alguns usuários. Não é urgente, mas gostaria de entender.",0.1107,0.1767,0.7126,negativo
+O login falha para alguns usuários. Obrigado desde já.,0.1577,0.1197,0.7226,negativo
+O login falha para alguns usuários. Podem me orientar?,0.1321,0.1709,0.6971,negativo
+"O login falha para alguns usuários. Quando for possível, verifiquem.",0.2535,0.1629,0.5836,negativo
+O login falha para alguns usuários. Se continuar assim vamos rever o contrato.,0.2841,0.1703,0.5456,negativo
+O painel fica lento no fim do dia. Estamos parados e precisamos de solução hoje.,0.3721,0.2012,0.4267,negativo
+O painel fica lento no fim do dia. Já é a terceira vez que isso acontece.,0.2999,0.2122,0.488,negativo
+O painel fica lento no fim do dia. Ninguém retornou o contato anterior.,0.2947,0.2826,0.4228,negativo
+"O painel fica lento no fim do dia. Não é urgente, mas gostaria de entender.",0.2379,0.2863,0.4758,negativo
+O painel fica lento no fim do dia. Obrigado desde já.,0.2295,0.1798,0.5907,negativo
+O painel fica lento no fim do dia. Podem me orientar?,0.2114,0.2675,0.5211,negativo
+"O painel fica lento no fim do dia. Quando for possível, verifiquem.",0.4141,0.2116,0.3743,positivo
+O painel fica lento no fim do dia. Se continuar assim vamos rever o contrato.,0.3734,0.2254,0.4012,negativo
+O preço não compensa o que entrega.,0.1769,0.3941,0.429,negativo
+O relatório trava antes de abrir. Estamos parados e precisamos de solução hoje.,0.383,0.2066,0.4104,negativo
+O relatório trava antes de abrir. Já é a terceira vez que isso acontece.,0.3562,0.2213,0.4225,negativo
+O relatório trava antes de abrir. Ninguém retornou o contato anterior.,0.3083,0.3231,0.3686,negativo
+"O relatório trava antes de abrir. Não é urgente, mas gostaria de entender.",0.2351,0.301,0.4639,negativo
+O relatório trava antes de abrir. Obrigado desde já.,0.2776,0.1861,0.5363,negativo
+O relatório trava antes de abrir. Podem me orientar?,0.2512,0.2759,0.473,negativo
+"O relatório trava antes de abrir. Quando for possível, verifiquem.",0.4617,0.2286,0.3097,positivo
+O relatório trava antes de abrir. Se continuar assim vamos rever o contrato.,0.4539,0.2345,0.3116,positivo
+O sistema vive lento apesar de que a equipe adotou muito rápido.,0.5321,0.2088,0.259,positivo
+O sistema vive lento.,0.5285,0.252,0.2195,positivo
+O suporte demora demais para responder apesar de que a equipe adotou muito rápido.,0.6116,0.1742,0.2142,positivo
+O suporte demora demais para responder.,0.5232,0.2066,0.2703,positivo
+O suporte resolve tudo com agilidade porém a ferramenta é confusa para o time.,0.2731,0.1795,0.5474,negativo
+O suporte resolve tudo com agilidade porém a integração quebra toda semana.,0.7122,0.1711,0.1168,positivo
+O suporte resolve tudo com agilidade porém o preço não compensa o que entrega.,0.4011,0.3063,0.2926,positivo
+O suporte resolve tudo com agilidade porém o sistema vive lento.,0.5902,0.2318,0.1781,positivo
+O suporte resolve tudo com agilidade.,0.7427,0.1288,0.1285,positivo
+Os contatos não chegam na outra ferramenta. Estamos parados e precisamos de solução hoje.,0.1658,0.3515,0.4826,negativo
+Os contatos não chegam na outra ferramenta. Já é a terceira vez que isso acontece.,0.1741,0.47,0.3559,neutro
+Os contatos não chegam na outra ferramenta. Ninguém retornou o contato anterior.,0.1367,0.5785,0.2849,neutro
+"Os contatos não chegam na outra ferramenta. Não é urgente, mas gostaria de entender.",0.1749,0.4685,0.3566,neutro
+Os contatos não chegam na outra ferramenta. Obrigado desde já.,0.1562,0.3714,0.4724,negativo
+Os contatos não chegam na outra ferramenta. Podem me orientar?,0.1678,0.4452,0.387,neutro
+"Os contatos não chegam na outra ferramenta. Quando for possível, verifiquem.",0.2557,0.5011,0.2432,neutro
+Os contatos não chegam na outra ferramenta. Se continuar assim vamos rever o contrato.,0.215,0.494,0.291,neutro
+Os relatórios mudaram nossa rotina porém a ferramenta é confusa para o time.,0.1135,0.1313,0.7552,negativo
+Os relatórios mudaram nossa rotina porém a integração quebra toda semana.,0.3745,0.229,0.3965,negativo
+Os relatórios mudaram nossa rotina porém o preço não compensa o que entrega.,0.1703,0.3368,0.4929,negativo
+Os relatórios mudaram nossa rotina porém o suporte demora demais para responder.,0.2624,0.2566,0.481,negativo
+Os relatórios mudaram nossa rotina.,0.2699,0.2162,0.5139,negativo
+Preciso da nota fiscal deste mês. Estamos parados e precisamos de solução hoje.,0.4224,0.1878,0.3898,positivo
+Preciso da nota fiscal deste mês. Já é a terceira vez que isso acontece.,0.4308,0.2035,0.3658,positivo
+Preciso da nota fiscal deste mês. Ninguém retornou o contato anterior.,0.3768,0.284,0.3392,positivo
+"Preciso da nota fiscal deste mês. Não é urgente, mas gostaria de entender.",0.26,0.3084,0.4316,negativo
+Preciso da nota fiscal deste mês. Obrigado desde já.,0.3065,0.1762,0.5173,negativo
+Preciso da nota fiscal deste mês. Podem me orientar?,0.3372,0.2619,0.4008,negativo
+"Preciso da nota fiscal deste mês. Quando for possível, verifiquem.",0.5233,0.202,0.2746,positivo
+Preciso da nota fiscal deste mês. Se continuar assim vamos rever o contrato.,0.4921,0.2153,0.2926,positivo
+Preciso de ajuda para configurar o funil. Estamos parados e precisamos de solução hoje.,0.6776,0.1065,0.2159,positivo
+Preciso de ajuda para configurar o funil. Já é a terceira vez que isso acontece.,0.696,0.1183,0.1857,positivo
+Preciso de ajuda para configurar o funil. Ninguém retornou o contato anterior.,0.6381,0.1749,0.187,positivo
+"Preciso de ajuda para configurar o funil. Não é urgente, mas gostaria de entender.",0.5282,0.2159,0.2559,positivo
+Preciso de ajuda para configurar o funil. Obrigado desde já.,0.6026,0.1148,0.2826,positivo
+Preciso de ajuda para configurar o funil. Podem me orientar?,0.545,0.184,0.2709,positivo
+"Preciso de ajuda para configurar o funil. Quando for possível, verifiquem.",0.7906,0.097,0.1124,positivo
+Preciso de ajuda para configurar o funil. Se continuar assim vamos rever o contrato.,0.7416,0.114,0.1444,positivo
+"Recomendo, a equipe adotou muito rápido porém a ferramenta é confusa para o time.",0.2929,0.1279,0.5792,negativo
+"Recomendo, a equipe adotou muito rápido porém a integração quebra toda semana.",0.8562,0.0815,0.0624,positivo
+"Recomendo, a equipe adotou muito rápido porém o preço não compensa o que entrega.",0.6884,0.1626,0.149,positivo
+"Recomendo, a equipe adotou muito rápido porém o sistema vive lento.",0.7696,0.133,0.0974,positivo
+"Recomendo, a equipe adotou muito rápido porém o suporte demora demais para responder.",0.7536,0.1204,0.1261,positivo
+"Recomendo, a equipe adotou muito rápido.",0.9136,0.045,0.0413,positivo
+"Recomendo, a integração funcionou de primeira porém a ferramenta é confusa para o time.",0.4788,0.1116,0.4096,positivo
+"Recomendo, a integração funcionou de primeira porém o preço não compensa o que entrega.",0.6287,0.1814,0.1899,positivo
+"Recomendo, a integração funcionou de primeira porém o suporte demora demais para responder.",0.8018,0.0977,0.1005,positivo
+"Recomendo, a integração funcionou de primeira.",0.8871,0.0589,0.0541,positivo
+"Recomendo, o funil ficou muito mais claro porém a integração quebra toda semana.",0.6003,0.2104,0.1893,positivo
+"Recomendo, o funil ficou muito mais claro porém o sistema vive lento.",0.4141,0.3168,0.269,positivo
+"Recomendo, o funil ficou muito mais claro porém o suporte demora demais para responder.",0.4343,0.2676,0.2982,positivo
+"Recomendo, o funil ficou muito mais claro.",0.433,0.2981,0.2689,positivo
+"Recomendo, o suporte resolve tudo com agilidade porém a ferramenta é confusa para o time.",0.4451,0.1351,0.4198,positivo
+"Recomendo, o suporte resolve tudo com agilidade porém a integração quebra toda semana.",0.8326,0.0877,0.0797,positivo
+"Recomendo, o suporte resolve tudo com agilidade porém o preço não compensa o que entrega.",0.5978,0.1931,0.2091,positivo
+"Recomendo, o suporte resolve tudo com agilidade porém o sistema vive lento.",0.7533,0.13,0.1167,positivo
+"Recomendo, o suporte resolve tudo com agilidade porém o suporte demora demais para responder.",0.6917,0.1374,0.1709,positivo
+"Recomendo, o suporte resolve tudo com agilidade.",0.8396,0.0692,0.0912,positivo
+"Recomendo, os relatórios mudaram nossa rotina porém a ferramenta é confusa para o time.",0.1442,0.1187,0.7371,negativo
+"Recomendo, os relatórios mudaram nossa rotina.",0.48,0.1448,0.3752,positivo
+É mediano: ainda estamos avaliando porém a equipe adotou muito rápido.,0.6468,0.2116,0.1416,positivo
+É mediano: ainda estamos avaliando porém a ferramenta é confusa para o time.,0.1436,0.1496,0.7068,negativo
+É mediano: ainda estamos avaliando porém o preço não compensa o que entrega.,0.3025,0.3455,0.352,negativo
+É mediano: ainda estamos avaliando porém o suporte resolve tudo com agilidade.,0.5544,0.2224,0.2232,positivo
+É mediano: ainda estamos avaliando.,0.4645,0.2578,0.2777,positivo
+É mediano: atende o básico porém o sistema vive lento.,0.465,0.3241,0.2109,positivo
+É mediano: atende o básico porém o suporte resolve tudo com agilidade.,0.5811,0.2381,0.1808,positivo
+É mediano: atende o básico.,0.4768,0.3203,0.2029,positivo
+"É mediano: funciona, mas falta personalização porém o suporte demora demais para responder.",0.2874,0.3922,0.3203,neutro
+"É mediano: funciona, mas falta personalização porém os relatórios mudaram nossa rotina.",0.2236,0.3551,0.4213,negativo
+"É mediano: funciona, mas falta personalização.",0.2333,0.3827,0.384,negativo
+É mediano: é parecido com o que já usávamos porém o funil ficou muito mais claro.,0.3388,0.2722,0.389,negativo
+É mediano: é parecido com o que já usávamos porém o suporte demora demais para responder.,0.394,0.2051,0.4009,negativo
+É mediano: é parecido com o que já usávamos.,0.3796,0.2064,0.414,negativo
+É parecido com o que já usávamos porém a equipe adotou muito rápido.,0.6491,0.1595,0.1914,positivo
+É parecido com o que já usávamos porém o suporte resolve tudo com agilidade.,0.5169,0.1618,0.3213,positivo
+É parecido com o que já usávamos.,0.4042,0.1622,0.4336,negativo
+Ótima experiência: a equipe adotou muito rápido porém a ferramenta é confusa para o time.,0.2046,0.1159,0.6795,negativo
+Ótima experiência: a equipe adotou muito rápido porém a integração quebra toda semana.,0.7741,0.1016,0.1243,positivo
+Ótima experiência: a equipe adotou muito rápido porém o preço não compensa o que entrega.,0.5418,0.186,0.2722,positivo
+Ótima experiência: a equipe adotou muito rápido porém o sistema vive lento.,0.6283,0.1666,0.2051,positivo
+Ótima experiência: a equipe adotou muito rápido porém o suporte demora demais para responder.,0.6399,0.1359,0.2241,positivo
+Ótima experiência: a equipe adotou muito rápido.,0.7912,0.079,0.1299,positivo
+Ótima experiência: a integração funcionou de primeira porém a integração quebra toda semana.,0.809,0.085,0.106,positivo
+Ótima experiência: a integração funcionou de primeira porém o preço não compensa o que entrega.,0.44,0.213,0.3469,positivo
+Ótima experiência: a integração funcionou de primeira porém o sistema vive lento.,0.7299,0.1195,0.1506,positivo
+Ótima experiência: a integração funcionou de primeira porém o suporte demora demais para responder.,0.7135,0.1146,0.1718,positivo
+Ótima experiência: a integração funcionou de primeira.,0.7856,0.0929,0.1215,positivo
+Ótima experiência: o funil ficou muito mais claro porém a integração quebra toda semana.,0.5363,0.2097,0.2541,positivo
+Ótima experiência: o funil ficou muito mais claro porém o preço não compensa o que entrega.,0.3169,0.3146,0.3685,negativo
+Ótima experiência: o funil ficou muito mais claro porém o sistema vive lento.,0.3554,0.2904,0.3542,positivo
+Ótima experiência: o funil ficou muito mais claro porém o suporte demora demais para responder.,0.3845,0.2473,0.3682,positivo
+Ótima experiência: o funil ficou muito mais claro.,0.3908,0.2791,0.3301,positivo
+Ótima experiência: o suporte resolve tudo com agilidade porém o preço não compensa o que entrega.,0.5033,0.2146,0.2821,positivo
+Ótima experiência: o suporte resolve tudo com agilidade porém o sistema vive lento.,0.6548,0.1574,0.1878,positivo
+Ótima experiência: o suporte resolve tudo com agilidade porém o suporte demora demais para responder.,0.6247,0.1534,0.2219,positivo
+Ótima experiência: o suporte resolve tudo com agilidade.,0.7392,0.1033,0.1575,positivo
+Ótima experiência: os relatórios mudaram nossa rotina porém a ferramenta é confusa para o time.,0.1254,0.1013,0.7733,negativo
+Ótima experiência: os relatórios mudaram nossa rotina porém o preço não compensa o que entrega.,0.1814,0.2228,0.5958,negativo
+Ótima experiência: os relatórios mudaram nossa rotina porém o sistema vive lento.,0.3787,0.1987,0.4226,negativo
+Ótima experiência: os relatórios mudaram nossa rotina porém o suporte demora demais para responder.,0.3778,0.174,0.4482,negativo
+Ótima experiência: os relatórios mudaram nossa rotina.,0.4047,0.144,0.4513,negativo
