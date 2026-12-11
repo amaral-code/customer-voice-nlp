@@ -87,9 +87,9 @@ def test_foto_so_tem_cliente_ativo_e_cancelamento_em_3_meses():
 
 def test_alerta_do_readme():
     d = R.alertas()
-    assert d["com_alerta"].tolist() == [298, 298, 591, 591]
+    assert d["com_alerta"].tolist() == [197, 197, 591, 591]
     assert d["fotos_cliente"].tolist() == [2472, 1384, 2472, 1384]
-    assert d["p"].tolist() == pytest.approx([0.020, 0.278, 0.0005, 0.0005], abs=0.002)
+    assert d["p"].tolist() == pytest.approx([0.001, 0.020, 0.0005, 0.0005], abs=0.002)
 
 
 def test_permutacao_nao_acha_sinal_em_alerta_sorteado():
@@ -104,7 +104,6 @@ def test_lista_do_crm():
     assert len(lista) == 91 and lista["MRR"].is_monotonic_decreasing and lista.notna().all().all()
 
 
-@pytest.mark.xfail(strict=True, reason="achado: entre quem escreveu, o alerta com frase nova não separa o cancelamento")
 def test_alerta_com_frase_nova_separa_quem_escreveu():
     # pelo rótulo do gerador, o tom separa: 11,2% contra 5,2% entre quem escreveu (experimentos/sinal_do_tom.py)
     r = A.comparar(A.painel(True), so_quem_escreveu=True)

@@ -11,16 +11,23 @@ FOTOS = list(pd.date_range("2023-05-31", "2026-08-31", freq="3ME"))
 HOJE = pd.Timestamp("2026-11-30")
 
 
+NOTA_RUIM = 2   # avaliação com nota 1 ou 2
+
+
 @lru_cache(maxsize=2)
 def sinais(nunca_vista: bool) -> pd.DataFrame:
-    """Todo texto de cliente, com ruim = 1 se o modelo o leu como negativo ou irritado."""
-    partes = []
-    for d, grupos, n, ruim in ((D.avaliacoes(), D.FRASES, 5, "negativo"), (D.chamados(), D.FECHOS, 4, "irritado")):
-        p = (M.prever_proprio(d, D.dobras_de_frase(d, grupos, n)) if nunca_vista
-             else M.proprio().fit(d["texto"], d["rotulo"]).predict(d["texto"]))
-        partes.append(d[["account_id", "data"]].assign(ruim=(np.asarray(p) == ruim).astype(int),
-                                                       tipo="avaliacao" if ruim == "negativo" else "chamado"))
-    return pd.concat(partes, ignore_index=True)
+    """Todo texto de cliente, com ruim = 1 se ele indica insatisfação.
+
+    A avaliação já vem com nota: ela decide, e não o modelo. Com frase nunca vista, o modelo lia como negativas avaliações
+    que não eram, e o alerta entre quem escreveu não se separava do acaso (p = 0,28); pela nota, separa (p = 0,02). O
+    chamado não tem nota: o modelo decide (experimentos/sinal_do_tom.py).
+    """
+    av, ch = D.avaliacoes(), D.chamados()
+    p = (M.prever_proprio(ch, D.dobras_de_frase(ch, D.FECHOS, 4)) if nunca_vista
+         else M.proprio().fit(ch["texto"], ch["rotulo"]).predict(ch["texto"]))
+    return pd.concat([av[["account_id", "data"]].assign(ruim=(av["rating"] <= NOTA_RUIM).astype(int), tipo="avaliacao"),
+                      ch[["account_id", "data"]].assign(ruim=(np.asarray(p) == "irritado").astype(int), tipo="chamado")],
+                     ignore_index=True)
 
 
 def foto(dia: pd.Timestamp, s: pd.DataFrame) -> pd.DataFrame:

@@ -70,8 +70,8 @@ ARI contra a categoria: 0,17
 
 | previsao | clientes | fotos_cliente | com_alerta | cancelou_com | cancelou_sem | pega | p |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| frase nunca vista | todos | 2472 | 298 | 0,094 | 0,057 | 0,183 | 0,020 |
-| frase nunca vista | só quem escreveu | 1384 | 298 | 0,094 | 0,073 | 0,262 | 0,278 |
+| frase nunca vista | todos | 2472 | 197 | 0,122 | 0,057 | 0,157 | 0,001 |
+| frase nunca vista | só quem escreveu | 1384 | 197 | 0,122 | 0,070 | 0,224 | 0,020 |
 | treinado com tudo | todos | 2472 | 591 | 0,112 | 0,046 | 0,431 | 0,000 |
 | treinado com tudo | só quem escreveu | 1384 | 591 | 0,112 | 0,052 | 0,617 | 0,000 |
 
