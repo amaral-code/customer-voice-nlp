@@ -102,3 +102,10 @@ def test_lista_do_crm():
     x, lista = A.foto(A.HOJE, A.sinais(False)), A.lista()
     assert lista["ID_NovaTech__c"].is_unique and set(lista["ID_NovaTech__c"]) == set(x.index[x["alerta"]])
     assert len(lista) == 91 and lista["MRR"].is_monotonic_decreasing and lista.notna().all().all()
+
+
+@pytest.mark.xfail(strict=True, reason="achado: entre quem escreveu, o alerta com frase nova não separa o cancelamento")
+def test_alerta_com_frase_nova_separa_quem_escreveu():
+    # pelo rótulo do gerador, o tom separa: 11,2% contra 5,2% entre quem escreveu (experimentos/sinal_do_tom.py)
+    r = A.comparar(A.painel(True), so_quem_escreveu=True)
+    assert r["cancelou_com"] - r["cancelou_sem"] > 0.04 and r["p"] < 0.05
